@@ -1,3 +1,7 @@
 Chinese glosses: JMdict-derived Chinese gloss translations © Y1Z (Tomoshi Dictionary), https://github.com/tomoshi-app/tomoshi-dict-data
 JMdict: Electronic Dictionary Research and Development Group, https://www.edrdg.org/
 Chinese gloss data adapted by selecting entries and matching word IDs and senses; CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+V7 curated thematic selection and frequency-ranked courses: frequency ranks from Tomoshi Dictionary data; Japanese example sentences retained from JMdict example data (Tatoeba). See JMdict and Tatoeba source licensing: https://www.edrdg.org/ and https://tatoeba.org/ . English example translations retained and marked [EN].
+
+15,000-word expansion: 10 additional curated topic levels and 190 additional frequency/POS levels. Original 100 course IDs and contents retained.
