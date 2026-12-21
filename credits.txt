@@ -1,0 +1,3 @@
+Chinese glosses: JMdict-derived Chinese gloss translations © Y1Z (Tomoshi Dictionary), https://github.com/tomoshi-app/tomoshi-dict-data
+JMdict: Electronic Dictionary Research and Development Group, https://www.edrdg.org/
+Chinese gloss data adapted by selecting entries and matching word IDs and senses; CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
